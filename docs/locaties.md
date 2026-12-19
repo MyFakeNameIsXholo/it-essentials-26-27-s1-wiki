@@ -1,17 +1,29 @@
-# Locaties
+# Locaties van My Hero Academia
 
 De plaatsen waar dit universum zich afspeelt.
 
 Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
 
-## VUL AAN
+---
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## U.A. High School
 
-## VUL AAN
+U.A. High School is een school waar jongeren worden opgeleid tot professionele helden.
+Izuku Midoriya en zijn klasgenoten leren hier hun Quirks te gebruiken.
+Ze krijgen verschillende trainingen om sterker te worden.
 
-VUL AAN
+---
 
-## VUL AAN
+## Heights Alliance
 
-VUL AAN
+Heights Alliance is het studentenverblijf van U.A. High School.
+De leerlingen van klas 1-A wonen hier samen.
+Deze locatie is belangrijk omdat de studenten hier ook buiten de lessen tijd met elkaar doorbrengen.
+
+---
+
+## Hero Office
+
+Hero Offices zijn werkplekken waar professionele helden hun werk organiseren.
+Helden vertrekken vanuit deze kantoren om mensen te helpen en schurken tegen te houden.
+Studenten kunnen hier ook ervaring opdoen tijdens hun stages.
